@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.3.4">
+  <diagram name="Product Class Diagram" id="MLBOVchG_VMN6KE425CX">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="333k7xhL5ioURpMcCvgk-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;&lt;Controller&gt;&gt;&#xa;ProductController&#xa;&#xa;+ getProducts(): ResponseEntity&lt;List&lt;Product&gt;&gt;&#xa;+ getProductById(id: Long): ResponseEntity&lt;Product&gt;&#xa;+ createProduct(@Valid productDto: ProductDTO): ResponseEntity&lt;Void&gt;&#xa;+ updateProduct(id: Long, @Valid productDto: ProductDTO): ResponseEntity&lt;Product&gt;&#xa;+ patchProduct(id: Long, productDto: ProductDTO): ResponseEntity&lt;Product&gt;&#xa;+ deleteProduct(id: Long): ResponseEntity&lt;Void&gt;&#xa;&#xa;Responsibilities:&#xa;- HTTP Entry: /products/**&#xa;- Handles GET, POST, PUT, PATCH, DELETE&#xa;- Validates with @Valid&#xa;- Returns 201 + Location header on POST" vertex="1">
+          <mxGeometry height="300" width="420" x="35" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="333k7xhL5ioURpMcCvgk-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ProductService&#xa;&#xa;+ findAll(): List&lt;Product&gt;&#xa;+ findById(id: Long): Product&#xa;+ save(product: Product): Product&#xa;+ update(id: Long, product: Product): Product&#xa;+ delete(id: Long): void" vertex="1">
+          <mxGeometry height="200" width="300" x="520" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="333k7xhL5ioURpMcCvgk-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Product&#xa;&#xa;- id: Long&#xa;- name: String&#xa;- price: double" vertex="1">
+          <mxGeometry height="140" width="250" x="520" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="333k7xhL5ioURpMcCvgk-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ProductDTO&#xa;&#xa;- name: String&#xa;- price: double" vertex="1">
+          <mxGeometry height="140" width="250" x="40" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="333k7xhL5ioURpMcCvgk-5" edge="1" parent="1" source="333k7xhL5ioURpMcCvgk-1" style="endArrow=block;html=1;" target="333k7xhL5ioURpMcCvgk-2" value="uses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="333k7xhL5ioURpMcCvgk-6" edge="1" parent="1" source="333k7xhL5ioURpMcCvgk-2" style="endArrow=block;html=1;" target="333k7xhL5ioURpMcCvgk-3" value="manages">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="333k7xhL5ioURpMcCvgk-7" edge="1" parent="1" source="333k7xhL5ioURpMcCvgk-1" style="endArrow=block;html=1;" target="333k7xhL5ioURpMcCvgk-4" value="validates">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="21IcPGgtHLInANrajvBc-1" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="410" x="40" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="21IcPGgtHLInANrajvBc-2" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="410" x="40" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="21IcPGgtHLInANrajvBc-3" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="250" x="40" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="21IcPGgtHLInANrajvBc-4" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="250" x="520" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="21IcPGgtHLInANrajvBc-5" parent="1" style="line;strokeWidth=2;html=1;" value="" vertex="1">
+          <mxGeometry height="10" width="290" x="520" y="130" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
